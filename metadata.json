@@ -1,0 +1,5 @@
+{
+  "name": "Lumina Dashboard",
+  "description": "Un dashboard profesional, moderno y minimalista con autenticación, gráficas interactivas y gestión de temas (claro/oscuro).",
+  "requestFramePermissions": []
+}
